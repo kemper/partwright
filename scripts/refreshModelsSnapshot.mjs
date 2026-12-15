@@ -136,7 +136,7 @@ function isChatToolModel(m) {
   if (!m || typeof m !== 'object') return false;
   if (m.tool_call !== true) return false;
   if (m.status === 'deprecated') return false;
-  if (!m.cost || typeof m.cost.input !== 'number') return false;
+  if (!m.cost || !(m.cost.input > 0) || !(m.cost.output > 0)) return false;
   if (!m.limit || !(m.limit.context > 0)) return false;
   // text-out only — the agent doesn't consume audio/image outputs.
   const outMods = m.modalities?.output;
