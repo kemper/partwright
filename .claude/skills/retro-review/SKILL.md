@@ -14,6 +14,8 @@ The human gate is **PR review**: you open a single **draft PR** with a report pl
 ### 1. Read the inbox
 Read every entry in `retros/inbox/`. If it's empty (or has only a stray entry or two with nothing actionable), post a one-line "nothing to review this week" summary and stop — don't manufacture work.
 
+Then list the open `chore: weekly retro …` PRs. Until one merges, its entries stay in the inbox and every later run reviews them again. If an open PR already covers entries you have, start from its report instead of from scratch, re-check each claim against current `main` (friction it lists may since be fixed), and name the PRs yours supersedes in the report so the human can close them.
+
 ### 2. Cluster and count votes
 Group entries by theme (use the `areas` tags as a starting point, but read the substance — a `testing` gripe and a `ci` gripe may be the same root issue). For each cluster, count how many **distinct sessions/agents** raised it. That cross-agent frequency is your signal:
 - **Multiple independent agents** hit it → systemic, high-priority.
