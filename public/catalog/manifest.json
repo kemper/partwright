@@ -1620,6 +1620,17 @@
     "decor"
    ],
    "printTested": true
+  },
+  {
+   "id": "kinetic-wave-machine",
+   "name": "Kinetic Wave Machine",
+   "file": "kinetic_wave_machine.partwright.json",
+   "language": "manifold-js",
+   "description": "A hand-cranked kinetic sculpture: fourteen rainbow followers ride a shaft of progressively phased brass cams, tracing a traveling wave as the crank turns. Deep-teal frame, brass mechanism, and separate moving parts \u2014 remix it with live params.",
+   "tags": [
+    "mechanical",
+    "decor"
+   ]
   }
  ]
 }

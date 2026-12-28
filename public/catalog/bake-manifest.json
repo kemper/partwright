@@ -539,6 +539,13 @@
         "maxGenus": null,
         "requiredLabels": []
       }
+    },
+    "kinetic-wave-machine": {
+      "source": "examples/kinetic_wave.js",
+      "gates": {
+        "maxGenus": null,
+        "requiredLabels": []
+      }
     }
   }
 }
