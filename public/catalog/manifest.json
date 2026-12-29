@@ -1620,6 +1620,17 @@
     "decor"
    ],
    "printTested": true
+  },
+  {
+   "id": "gimbal-gyroscope",
+   "name": "Gimbal Gyroscope",
+   "file": "gimbal_gyroscope.partwright.json",
+   "language": "manifold-js",
+   "description": "A nested, articulated desk gyroscope: three colored gimbal rings and a banded ruby orb swing on captive steel axles with brass caps above a midnight-indigo plinth. Live pose params rotate each ring and the orb.",
+   "tags": [
+    "decor",
+    "mechanical"
+   ]
   }
  ]
 }

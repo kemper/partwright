@@ -539,6 +539,18 @@
         "maxGenus": null,
         "requiredLabels": []
       }
+    },
+    "gimbal-gyroscope": {
+      "source": "examples/gimbal_gyroscope.js",
+      "gates": {
+        "maxGenus": null,
+        "requiredLabels": [
+          "ring-outer",
+          "ring-middle",
+          "ring-inner",
+          "orb"
+        ]
+      }
     }
   }
 }
