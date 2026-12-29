@@ -27,9 +27,12 @@ concurrency:
 permissions:
   contents: write
 
+# Runners are pinned to ubuntu-24.04: the Playwright version we use has no
+# Chromium build for Ubuntu 26.04, which ubuntu-latest now resolves to (#1287).
+# Unpin after upgrading Playwright.
 jobs:
   build-unit:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
@@ -43,7 +46,7 @@ jobs:
         run: npm run test:unit
 
   e2e:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     timeout-minutes: 25
     strategy:
       fail-fast: false
@@ -86,7 +89,7 @@ jobs:
 
   promote:
     needs: [build-unit, e2e]
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     steps:
       - uses: actions/checkout@v4
         with:
